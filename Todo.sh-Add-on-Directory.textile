@@ -68,6 +68,7 @@ h3. Table of Contents
 ** "today - Display tasks tagged for today":#today--see-todays-tasks
 ** "autopri - Autoprioritise tasks based on time till due":#autoprioritise-tasks
 ** "dorecur – Add new tasks as required for recurrence":#dorecur
+** "gimme - Pick a task at random based on criteria":#gimme
 
 h1(#installation). Installation
 
@@ -1195,3 +1196,16 @@ TODO: 1 marked as done.
 </code></pre>
 
 "Project Page":https://github.com/owenh000/todo.txt-cli-dorecur
+
+h2(#gimme). __gimme__: Select a task at random based on criteria
+
+**gimme** selects a task at random based on criteria. (**gimmef** does the same, but using a specified file).
+
+<pre><code>
+$ todo.sh gimme @computer # Selects an item from your default todo.txt file having @computer.
+$ todo.sh gimme @computer +foo  # Selects an item from your default todo.txt file matching @computer and +foo.
+$ todo.sh gimmef someday.txt  # Selects an item from your someday.txt file.
+$ todo.sh gimmef someday.txt pepper  # Selects an item from your someday.txt file having "pepper".
+</code></pre>
+
+"Project Page":https://github.com/craigmaloney/gimme
