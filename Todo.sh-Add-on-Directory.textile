@@ -12,6 +12,7 @@ h3. Table of Contents
 * New/Enhanced Actions
 ** "add – Add with created-on date":#add-with-created-on
 ** "add – Add and do or prioritize in one step":#add-and-do--add-and-pri-in-one-step
+** "addsc - Add and schedule for current day":#addsc
 ** "addu - Add if unique/doesn't already exist":#addu
 ** "archive – Archive only selected done items":#archive-only-selected-done-items 
 ** "edit – Edit in a designated text editor":#edit-open-in-text-editor
@@ -152,6 +153,20 @@ It also allows to set a priority when adding an item using the following syntax:
 Variations:
 * __add__ and __do__  "Gina's addx":http://github.com/ginatrapani/todo.txt-cli/blob/addons/.todo.actions.d/addx
 * __add__ and __pri__ "Gina's adda":http://github.com/ginatrapani/todo.txt-cli/blob/addons/.todo.actions.d/adda
+
+h2(#addsc). __addsc__: Add and schedule for today.
+
+This will add a task and schedule a task for today.
+
+Requires the "schedule":#schedule-work-with-date-threshold add-on to schedule the date.
+
+"Project page":https://github.com/craigmaloney/addsc
+
+
+
+<pre><code>todo.sh addsc "Task to be added"</code></pre>
+
+
 
 h2(#addu). __addu__: Add if unique
 
