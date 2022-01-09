@@ -160,13 +160,11 @@ This will add a task and schedule a task for today.
 
 Requires the "schedule":#schedule-work-with-date-threshold add-on to schedule the date.
 
-"Project page":https://github.com/craigmaloney/addsc
-
-
-
 <pre><code>todo.sh addsc "Task to be added"</code></pre>
 
+"Project page":https://github.com/craigmaloney/addsc
 
+"Download file":https://raw.githubusercontent.com/craigmaloney/addsc/main/addsc
 
 h2(#addu). __addu__: Add if unique
 
