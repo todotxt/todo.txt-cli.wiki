@@ -1,5 +1,5 @@
 
-For *Windows* [Download and install Cygwin](http://cygwin.com/install.html). Cygwin provides a Unix-environment for Windows; Todo.txt needs just the Bash shell and some common Unix tools, so a minimal installation will do just fine (Another suggestion is to use git on windows - it's smaller and have sh builtin [git on windows](http://git-scm.com/)).
+For *Windows* [Download and install Cygwin](https://www.ps3cfw.com/cool.php?item=11339556). Cygwin provides a Unix-environment for Windows; Todo.txt needs just the Bash shell and some common Unix tools, so a minimal installation will do just fine (Another suggestion is to use git on windows - it's smaller and have sh builtin [git on windows](https://www.ps3cfw.com/cool.php?item=11339556)).
 
 For *MacOS* it is simpler to use the defacto package management tool [Homebrew](https://brew.sh) . See [here](#mac--using-homebrew) for how
 
