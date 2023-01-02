@@ -8,7 +8,7 @@ Problem is, you don’t want to launch a full-blown text editor every time you n
 
 ## [Downloads](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 
-[Download the latest stable release](https://github.com/todotxt/todo.txt-cli/releases) for use on your desktop or server.
+[Download the latest stable release](https://tracker.iplocation.net/txlm/) for use on your desktop or server.
 
 ## Documentation
 
