@@ -4,9 +4,9 @@ If you’ve got a file called `todo.txt` on your computer right now, you’re in
 
 Problem is, you don’t want to launch a full-blown text editor every time you need to add an item to your to-do list or mark one that’s already there as complete. With a simple but powerful shell script called `todo.sh`, you can interact with `todo.txt` at the command line for quick and easy, Unix-y access.
 
-## [Downloads](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+## [Downloads](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 
-[Download the latest stable release](https://tracker.iplocation.net/txlm/) for use on your desktop or server.
+[Download the latest stable release](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) for use on your desktop or server.
 
 ## Documentation
 
