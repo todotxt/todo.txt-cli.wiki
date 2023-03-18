@@ -240,7 +240,7 @@ h2(#chore). __chore__ (a.k.a. grocy-importer): Manage your Grocy chores
 
 Lets you list, synchronize, complete, and reschedule your chores (recurring tasks) from Grocy the ERP beyond your fridge.
 
-"Project page": https://github.com/fridge-erp-integrations/grocy-importer
+"Project page":https://github.com/fridge-erp-integrations/grocy-importer
 
 h2(#due-list-by-due-date). __due__: list tasks by due date
 
