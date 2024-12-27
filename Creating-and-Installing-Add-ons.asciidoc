@@ -20,6 +20,8 @@ For example:
 $ chmod +x ~/.todo.actions.d/review
 ```
 
+Alternatively, the add-on can also be placed in a **subfolder** with the same name as the action (e.g. `.todo.actions.d/review/review`); this allows you to directly check out separate Git repositories (or Git submodules) into your `$TODO_ACTIONS_DIR` directory.
+
 Use the new or overridden action the normal todo.sh way.
 
 For example:
