@@ -1,7 +1,7 @@
 
-For *Windows* [Download and install Cygwin](https://cygwin.com/install.html). Cygwin provides a Unix-environment for Windows; Todo.txt needs just the Bash shell and some common Unix tools, so a minimal installation will do just fine (Another suggestion is to use git on windows - it's smaller and have sh builtin [git on windows](https://git-scm.com)).
+For *Windows* [Download and install Cygwin](https://cygwin.com/install.html). Cygwin provides a Unix-environment for Windows; Todo.txt needs just the Bash shell and some common Unix tools, so a minimal installation will do just fine. (Another suggestion is to use Git on windows - it's smaller and has a sh builtin: [Git on Windows](https://git-scm.com).)
 
-For *MacOS* it is simpler to use the defacto package management tool [Homebrew](https://brew.sh) . See [here](#mac--using-homebrew) for how
+For *MacOS* it is simpler to use the defacto package management tool [Homebrew](https://brew.sh) . See [below](#macos-using-homebrew) for how.
 
 ---
 
@@ -31,7 +31,7 @@ _or_ put it somewhere in your home directory and source it from your `.bashrc`:
 $ source todo_completion
 ```
 
-Now you can type `$ ./todo.sh ad<Tab>` and Bash will autocomplete the action to `$ ./todo.sh add`. Any words that begin with + or ` will be completed using projects or contexts, respectively. Task numbers will append the task text as a shell comment.
+Now you can type `$ ./todo.sh ad<Tab>` and Bash will autocomplete the action to `$ ./todo.sh add`. Any words that begin with + or @ will be completed using projects or contexts, respectively. Task numbers will append the task text as a shell comment.
 
 Note: If you define an alias (e.g. `t`) to todo.sh, you need to explicitly enable completion for it, too (also put this into your `.bashrc`):
 
@@ -39,14 +39,14 @@ Note: If you define an alias (e.g. `t`) to todo.sh, you need to explicitly enabl
 $ complete -F _todo t
 ```
 
-## MAC : Using Homebrew
+## MacOS: Using Homebrew
 
 1. Download the latest version by running 
 ```bash 
 brew install todo-txt
 ```
 
-2. By default brew installs packages on ` usr/local/opt/ ` , so you'll need to copy the config file to HOME by running 
+2. By default brew installs packages on `/usr/local/opt/` , so you'll need to copy the config file to HOME by running 
 ```bash
  cp /usr/local/opt/todo-txt/todo.cfg ~/.todo.cfg 
 ```
