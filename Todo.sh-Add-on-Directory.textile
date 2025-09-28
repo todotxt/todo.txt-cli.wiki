@@ -12,6 +12,7 @@ h3. Table of Contents
 * New/Enhanced Actions
 ** "add – Add with created-on date":#add-with-created-on
 ** "add – Add and do or prioritize in one step":#add-and-do--add-and-pri-in-one-step
+** "addr - Add a new item with the same contexts and projects as the last item":#addr
 ** "addsc - Add and schedule for current day":#addsc
 ** "addu - Add if unique/doesn't already exist":#addu
 ** "archive – Archive only selected done items":#archive-only-selected-done-items 
@@ -154,6 +155,17 @@ It also allows to set a priority when adding an item using the following syntax:
 Variations:
 * __add__ and __do__  "Gina's addx":http://github.com/ginatrapani/todo.txt-cli/blob/addons/.todo.actions.d/addx
 * __add__ and __pri__ "Gina's adda":http://github.com/ginatrapani/todo.txt-cli/blob/addons/.todo.actions.d/adda
+
+h2(#addr). __addr__: Add a new item with the same contexts and projects as the last item.
+
+This will add a new item with the same contexts and projects as the latest added item.
+
+<pre><code>todo.sh addr "New item"</code></pre>
+
+"Project page":https://github.com/mhalano/todo.txt-addons
+
+"Download file":https://raw.githubusercontent.com/mhalano/todo.txt-addons/refs/heads/main/addr
+
 
 h2(#addsc). __addsc__: Add and schedule for today.
 
