@@ -1,4 +1,4 @@
-Todo.sh add-ons let you add new todo.sh actions or change (override) default actions.  Visit the https://github.com/todotxt/todo.txt-cli/wiki/Todo.sh-Add-on-Directory[Todo.sh Add-on Directory] to find browse available add-ons.
+Todo.sh add-ons let you add new todo.sh actions or change (override) default actions.  Visit the [[Todo.sh Add-on Directory]] to find browse available add-ons.
 
 ## Installing Add-ons
 
@@ -68,7 +68,7 @@ and the following environmental variables not documented in the usage message:
 * `TODOTXT_CFG_FILE` - complete path to user's todo.sh configuration file
 * `TODO_DIR` - complete path to the todo.txt file
 
-See https://github.com/todotxt/todo.txt-cli/wiki/Creating-Add-ons:-Examples[here for a complete example add-on script].
+See [[Creating-Add-ons:-Examples]] for a complete example.
 
 ## Aliasing Add-ons
 
