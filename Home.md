@@ -13,9 +13,9 @@ Problem is, you don’t want to launch a full-blown text editor every time you n
 - [[User Documentation]] - Find out how to install and use Todo.txt CLI, and get tips and tricks.
 - [[Developer Documentation]] - Contribute to Todo.txt CLI and build your own custom add-ons.
 
-## [Mailing List](http://groups.yahoo.com/group/todotxt/)
+## Community
 
-Get support and ask questions on [the mailing list](http://groups.yahoo.com/group/todotxt/).
+See [here](/todotxt/todo.txt-cli#community).
 
 ## Platform Compatibility
 
@@ -25,8 +25,6 @@ Get support and ask questions on [the mailing list](http://groups.yahoo.com/grou
 - Mac OS X 10.4+ Terminal
 - Ubuntu 15.10 / `sed` 4.1.4 / `grep` 2.5.1 / `cat` 5.2.1 / `wc` 5.2.1
 - Arch Linux
-
-[Let us know](http://groups.yahoo.com/group/todotxt/) if you’re using `todo.sh` successfully anywhere else.
 
 ## Quick Links
 
