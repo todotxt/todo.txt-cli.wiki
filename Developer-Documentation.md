@@ -1,13 +1,13 @@
-To contribute to Todo.txt CLI, *fork [the repository](http://github.com/todotxt/todo.txt-cli)* and make your changes, including tests. *Then issue a pull request* via GitHub to submit your changes for review and possible inclusion in the master. Big or disruptive changes are best discussed on the [mailing list](http://groups.yahoo.com/group/todotxt/) first.
+To contribute to Todo.txt CLI, *fork [the repository](https://github.com/todotxt/todo.txt-cli)* and make your changes, including tests. *Then issue a pull request* via GitHub to submit your changes for review and possible inclusion in the master. New features, big or disruptive changes should be [discussed](https://github.com/todotxt/todo.txt-cli/discussions) first.
 
 * [[Creating Add-ons: Examples]]
-* [Known Bugs](http://github.com/todotxt/todo.txt-cli/issues)
+* [Known Bugs](https://github.com/todotxt/todo.txt-cli/issues)
 
 ## Contributing patches and enhancements via Git / GitHub
 
 ### Initial Fork
 
-You need to register on GitHub first - it's free and quick to do. After registering, you need to add your SSH public keys to be able to push your changes to your repository. On the [Todo.txt GitHub pages](http://github.com/todotxt/todo.txt-cli/), click the _Fork this project_ button. This will create your personal fork `git@github.com:username/projectname.git`.
+You need to register on GitHub first - it's free and quick to do. After registering, you need to add your SSH public keys to be able to push your changes to your repository. On the [Todo.txt GitHub pages](https://github.com/todotxt/todo.txt-cli/), click the _Fork this project_ button. This will create your personal fork `git@github.com:username/projectname.git`.
 
 On your dev system, install Git and clone your repository:
 
