@@ -51,14 +51,25 @@ $ git merge upstream/master
 
 ### Packaging a Distribution
 
-Make sure all changes are committed, and tag the current state of the repo.
-```bash
-$ git tag -a v2.1 -m "Historical v2.1"
-```
+1. Create a branch `release/v9.99.9` from the master branch.
+1. Documentation: Update the changelog with changes since _previous release_
 
-Then, run the Makefile dist action:
+Make sure all changes are committed, and tag the current state of the repo, then create the distribution archives:
+
 ```bash
+$ git tag -a v9.99.9 -m 'Version 9.99.9'
+$ rm VERSION-FILE
+$ make disttest
 $ make dist
 ```
 
-This will create .zip and .tar archives to upload to the Downloads section.
+1. Create a PR, and **fast-forward merge** it into the master branch.
+Attention! A |Rebase| merge is not sufficient; apparently GitHub rebases the single commit even if it's even with the master branch!
+```
+$ git push upstream refs/tags/v9.99.9
+```
+
+1. Browse to the new tag in GitHub, and create a new release off of it.
+   Title is `v9.99.9`, and the body is the changelog since the previous release.
+   You don't need to copy the link references, as GitHub auto-links the `#999` issue and PR numbers.
+1. Drag the two release artifacts (`todo.txt_cli-9.99.9.{tar.gz,zip}`) into the release page, and publish the release.
