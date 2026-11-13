@@ -412,8 +412,8 @@ Example:
   $ todo.sh view before  +project   # Show todo items  grouped by date before and with today and filtered by +project
 
 "Discussion thread":http://tech.groups.yahoo.com/group/todotxt/message/2750
-"Project page":http://github.com/markwu/todo-cli-plugins
-"Download file":http://github.com/markwu/todo-cli-plugins/raw/master/view
+"Project page":http://github.com/todotxt/plugin-view
+"Download file":http://github.com/todotxt/plugin-view/raw/master/view
 
 h2(#lately-report-of-recently-completed-tasks). __lately__: Report of recently completed tasks
 
