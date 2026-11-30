@@ -52,7 +52,8 @@ $ git merge upstream/master
 ### Packaging a Distribution
 
 1. Create a branch `release/v9.99.9` from the master branch.
-1. Documentation: Update the changelog with changes since _previous release_
+1. Update `CHANGELOG.md` with the release version and date, link the compare URL; commit as
+> Documentation: Update the changelog with changes since _previous release_
 
 Make sure all changes are committed, and tag the current state of the repo, then create the distribution archives:
 
@@ -63,9 +64,11 @@ $ make disttest
 $ make dist
 ```
 
-1. Create a PR, and **fast-forward merge** it into the master branch.
+1. Create a PR (title: `Release: 9.99.9`); add a short justification in the body
+1. After all checks have passed, **fast-forward merge** into the master branch.
 Attention! A |Rebase| merge is not sufficient; apparently GitHub rebases the single commit even if it's even with the master branch!
-```
+(And with that the tag would be on the wrong commit.)
+```bash
 $ git push upstream refs/tags/v9.99.9
 ```
 
