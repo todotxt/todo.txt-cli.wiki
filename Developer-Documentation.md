@@ -59,7 +59,6 @@ Make sure all changes are committed, and tag the current state of the repo, then
 
 ```bash
 $ git tag -a v9.99.9 -m 'Version 9.99.9'
-$ rm VERSION-FILE
 $ make disttest
 $ make dist
 ```
@@ -76,3 +75,8 @@ $ git push upstream refs/tags/v9.99.9
    Title is `v9.99.9`, and the body is the changelog since the previous release.
    You don't need to copy the link references, as GitHub auto-links the `#999` issue and PR numbers.
 1. Drag the two release artifacts (`todo.txt_cli-9.99.9.{tar.gz,zip}`) into the release page, and publish the release.
+1. Cleanup:
+
+```bash
+$ make clean
+```
