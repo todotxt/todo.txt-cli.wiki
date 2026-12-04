@@ -35,6 +35,8 @@ Manage todo.txt using Rofi or Dmenu. [Todotxtmenu](https://github.com/firecat53/
 
 # Cross platform
 
+[**koppter**](https://github.com/contextswitcher/koppter): Automatically syncs via git, offers a family calendar, plans, and blocks slots in Outlook (written in Kotlin).
+
 [**Todour**](http://nerdur.com/todour-pl/) is a simple and fast GUI for Mac, Windows and Linux for managing a todo.txt list (written in C++/Qt)
 
 # Mac
@@ -83,6 +85,8 @@ _Simpletask_, for **Android**: [simpletask-android](https://github.com/mpcjansse
 (Checkout variants for the text files to be [saved in Dropbox](https://github.com/mpcjanssen/simpletask-android#dropbox) and to be [saved in Nextcloud](https://github.com/mpcjanssen/simpletask-android#nextcloud))
 
 **Todo.txt for Android**: Simple, light, android app, integrates with _Dropbox & Google Drive_, includes home screen widgets, notifications, and app shortcuts. Supports Andoird 6.0 Marshmallow and higher. [Get it on the Play Store](https://play.google.com/store/apps/details?id=net.c306.ttsuper)
+
+_[koppter](https://github.com/contextswitcher/koppter)_, for **Android**: Automatically syncs via git, offers a family calendar, plans, and blocks slots in Outlook.
 
 # Thunderbird/Lightning
 
